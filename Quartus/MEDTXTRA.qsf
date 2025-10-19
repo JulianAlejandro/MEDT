@@ -1,0 +1,154 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2016 Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, the Altera Quartus Prime License Agreement,
+# the Altera MegaCore Function License Agreement, or other 
+# applicable license agreement, including, without limitation, 
+# that your use is for the sole purpose of programming logic 
+# devices manufactured by Altera and sold by Altera or its 
+# authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus Prime
+# Version 16.0.0 Build 211 04/27/2016 SJ Lite Edition
+# Date created = 12:29:12  June 18, 2019
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		MEDTXTRA_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus Prime software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M50DAF484C8GES
+set_global_assignment -name TOP_LEVEL_ENTITY MEDTXTRA
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 16.0.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "12:29:12  JUNE 18, 2019"
+set_global_assignment -name LAST_QUARTUS_VERSION 16.0.0
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PACKAGE FBGA
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 484
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+
+
+
+
+
+
+set_location_assignment PIN_M8 -to clk
+set_instance_assignment -name IO_STANDARD "2.5 V" -to clk
+
+
+set_location_assignment PIN_H21 -to nRst
+set_instance_assignment -name IO_STANDARD "1.5 V SCHMITT TRIGGER" -to nRst
+
+
+set_location_assignment PIN_V10 -to mux_disp[7]
+set_location_assignment PIN_AA6 -to mux_disp[6]
+set_location_assignment PIN_AB6 -to mux_disp[5]
+set_location_assignment PIN_R11 -to mux_disp[4]
+set_location_assignment PIN_AB8 -to mux_disp[3]
+set_location_assignment PIN_W8 -to mux_disp[2]
+set_location_assignment PIN_W6 -to mux_disp[1]
+set_location_assignment PIN_Y5 -to mux_disp[0]
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to mux_disp
+
+set_location_assignment PIN_AB12 -to seg[7]
+set_location_assignment PIN_AA13 -to seg[6]
+set_location_assignment PIN_W12 -to seg[5]
+set_location_assignment PIN_AA15 -to seg[4]
+set_location_assignment PIN_AB10 -to seg[3]
+set_location_assignment PIN_W15 -to seg[2]
+set_location_assignment PIN_AB11 -to seg[1]
+set_location_assignment PIN_W16 -to seg[0]
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to seg
+
+set_location_assignment PIN_Y2 -to SDAT
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to SDAT
+
+set_location_assignment PIN_AA1 -to SC
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SC
+
+set_location_assignment PIN_AB4 -to nCS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to nCS
+
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+
+set_location_assignment PIN_AB2 -to SCL
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SCL
+
+set_location_assignment PIN_AB3 -to SDA
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SDA
+
+
+
+set_location_assignment PIN_C5 -to salida_led
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to salida_led
+set_global_assignment -name SDC_FILE MEDTXTRA.out.sdc
+set_global_assignment -name VHDL_FILE ../hdl/TOP/MEDTXTRA.vhd
+set_global_assignment -name VHDL_FILE ../hdl/TIMER/timer.vhd
+set_global_assignment -name VHDL_FILE "../hdl/Procesador Medida/procesador_medida_T.vhd"
+set_global_assignment -name VHDL_FILE ../hdl/PLL/pll_100MHz.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/reg_out_SDA.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/reg_in_SDA.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/RAM_DP_256x8.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/periferico_i2c.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/interfaz_periferico.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/interfaz_i2c.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/gen_SCL.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/filtro_SDA.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/FIFO_dp_256x8.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/fifo_256x8_dp.vhd
+set_global_assignment -name VHDL_FILE ../hdl/periferico_i2c/control_i2c.vhd
+set_global_assignment -name VHDL_FILE "../hdl/Periferico SPI/reg_out_SIO.vhd"
+set_global_assignment -name VHDL_FILE "../hdl/Periferico SPI/reg_in_SIO.vhd"
+set_global_assignment -name VHDL_FILE "../hdl/Periferico SPI/periferico_SPI.vhd"
+set_global_assignment -name VHDL_FILE "../hdl/Periferico SPI/gen_SC.vhd"
+set_global_assignment -name VHDL_FILE "../hdl/Periferico SPI/control_SPI.vhd"
+set_global_assignment -name VHDL_FILE ../hdl/Displays/Displays.vhd
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

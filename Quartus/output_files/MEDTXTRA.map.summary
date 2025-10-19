@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Mon Jul 01 14:09:57 2019
+Quartus Prime Version : 16.0.0 Build 211 04/27/2016 SJ Lite Edition
+Revision Name : MEDTXTRA
+Top-level Entity Name : MEDTXTRA
+Family : MAX 10
+Total logic elements : 843
+    Total combinational functions : 803
+    Dedicated logic registers : 332
+Total registers : 332
+Total pins : 24
+Total virtual pins : 0
+Total memory bits : 4,096
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1
+UFM blocks : 0
+ADC blocks : 0

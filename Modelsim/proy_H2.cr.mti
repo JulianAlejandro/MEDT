@@ -1,0 +1,1398 @@
+{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Displays/Displays.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Displays/Displays.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity displays
+-- Compiling architecture rtl of displays
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SC
+-- Compiling architecture rtl of gen_SC
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SIO
+-- Compiling architecture rtl of reg_out_SIO
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity monitor_slave_i2c
+-- Compiling architecture sim of monitor_slave_i2c
+
+} {} {}} ../Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling package pack_seq_slave_i2c
+-- Compiling package body pack_seq_slave_i2c
+-- Loading package pack_seq_slave_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SCL
+-- Compiling architecture rtl of gen_SCL
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FIFO_dp_256x8
+-- Compiling architecture SYN of fifo_dp_256x8
+
+} {} {}} ../Modelsim/TEST/test_timer/TB_timer.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_timer
+-- Compiling architecture test of TB_timer
+-- Loading entity timer
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/sequencer_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/sequencer_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:39 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/sequencer_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Compiling entity sequencer_slave_i2c
+-- Compiling architecture sim of sequencer_slave_i2c
+End time: 17:44:39 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/colector_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity colector_slave_i2c
+-- Compiling architecture sim of colector_slave_i2c
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_i2c
+-- Compiling architecture estructural of periferico_i2c
+-- Loading entity interfaz_periferico
+-- Loading entity interfaz_i2c
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_i2c
+-- Compiling architecture rtl of ctrl_i2c
+
+} {} {}} {../hdl/Periferico SPI/reg_in_SIO.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SIO
+-- Compiling architecture rtl of reg_in_SIO
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MEDTXTRA
+-- Compiling architecture estructural of MEDTXTRA
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading entity timer
+-- Loading entity periferico_SPI
+-- Loading entity periferico_i2c
+-- Loading entity procesador_medida_T
+-- Loading entity displays
+-- Loading entity pll_100MHz
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package altera_mf_components
+-- Compiling entity RAM_dp_256x8
+-- Compiling architecture SYN of ram_dp_256x8
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Compiling package pack_random_functions
+-- Compiling package body pack_random_functions
+-- Loading package pack_random_functions
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_seq_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_seq_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:39 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_seq_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling package pack_seq_slave_i2c
+-- Compiling package body pack_seq_slave_i2c
+-- Loading package pack_seq_slave_i2c
+End time: 17:44:39 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity monitor_slave_i2c
+-- Compiling architecture sim of monitor_slave_i2c
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity monitor_slave_i2c
+-- Compiling architecture sim of monitor_slave_i2c
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:34 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_SPI
+-- Compiling architecture estructural of periferico_SPI
+-- Loading entity ctrl_SPI
+-- Loading entity gen_SC
+-- Loading entity reg_in_SIO
+-- Loading entity reg_out_SIO
+End time: 17:44:34 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {../hdl/Procesador Medida/procesador_medida_T.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity procesador_medida_T
+-- Compiling architecture rtl of procesador_medida_T
+
+} {} {}} ../Modelsim/TEST/test_i2c/responder_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity responder_slave_i2c
+-- Compiling architecture sim of responder_slave_i2c
+
+} {} {}} ../Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Compiling entity sequencer_slave_i2c
+-- Compiling architecture sim of sequencer_slave_i2c
+
+} {} {}} ../hdl/periferico_i2c/FIFO_dp_256x8.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FIFO_dp_256x8
+-- Compiling architecture SYN of fifo_dp_256x8
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TIMER/timer.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TIMER/timer.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:37 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TIMER/timer.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity timer
+-- Compiling architecture rtl of timer
+End time: 17:44:37 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:33 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SIO
+-- Compiling architecture rtl of reg_out_SIO
+End time: 17:44:33 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../hdl/periferico_i2c/periferico_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_i2c
+-- Compiling architecture estructural of periferico_i2c
+-- Loading entity interfaz_periferico
+-- Loading entity interfaz_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_Displays
+-- Compiling architecture test of TB_Displays
+-- Loading entity displays
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:37 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MEDTSCAP
+-- Compiling architecture estructural of MEDTSCAP
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading entity timer
+-- Loading entity periferico_SPI
+-- Loading entity periferico_i2c
+-- Loading entity procesador_medida_T
+-- Loading entity displays
+-- Loading entity pll_100MHz
+End time: 17:44:37 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_i2c
+-- Compiling architecture estructural of interfaz_i2c
+-- Loading entity gen_SCL
+-- Loading entity ctrl_i2c
+-- Loading entity reg_out_SDA
+-- Loading entity filtro_SDA
+-- Loading entity reg_in_SDA
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../hdl/TOP/MEDTXTRA.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MEDTXTRA
+-- Compiling architecture estructural of MEDTXTRA
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading entity timer
+-- Loading entity periferico_SPI
+-- Loading entity periferico_i2c
+-- Loading entity procesador_medida_T
+-- Loading entity displays
+-- Loading entity pll_100MHz
+
+} {} {}} ../hdl/periferico_i2c/RAM_DP_256x8.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package altera_mf_components
+-- Compiling entity RAM_dp_256x8
+-- Compiling architecture SYN of ram_dp_256x8
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_random_functions.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_random_functions.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:39 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_random_functions.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Compiling package pack_random_functions
+-- Compiling package body pack_random_functions
+-- Loading package pack_random_functions
+End time: 17:44:39 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/pack_random_functions.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Compiling package pack_random_functions
+-- Compiling package body pack_random_functions
+-- Loading package pack_random_functions
+
+} {} {}} ../hdl/periferico_i2c/interfaz_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_i2c
+-- Compiling architecture estructural of interfaz_i2c
+-- Loading entity gen_SCL
+-- Loading entity ctrl_i2c
+-- Loading entity reg_out_SDA
+-- Loading entity filtro_SDA
+-- Loading entity reg_in_SDA
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Compiling package pack_agente_slave_i2c
+-- Compiling package body pack_agente_slave_i2c
+-- Loading package pack_agente_slave_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_SPI
+-- Compiling architecture estructural of periferico_SPI
+-- Loading entity ctrl_SPI
+-- Loading entity gen_SC
+-- Loading entity reg_in_SIO
+-- Loading entity reg_out_SIO
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity fifo_256x8_dp
+-- Compiling architecture rtl of fifo_256x8_dp
+-- Loading package altera_mf_components
+-- Loading entity RAM_dp_256x8
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SDA
+-- Compiling architecture rtl of reg_in_SDA
+
+} {} {}} ../hdl/PLL/pll_100MHz.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/PLL/pll_100MHz.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity pll_100MHz
+-- Compiling architecture sim of pll_100mhz
+-- Compiling architecture SYN of pll_100mhz
+-- Loading entity pll_100MHz
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/driver_clk_nRst.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/driver_clk_nRst.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/driver_clk_nRst.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity driver_clk_nRst
+-- Compiling architecture sim of driver_clk_nRst
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/driver_clk_nRst.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity driver_clk_nRst
+-- Compiling architecture sim of driver_clk_nRst
+
+} {} {}} ../hdl/periferico_i2c/reg_out_SDA.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SDA
+-- Compiling architecture rtl of reg_out_SDA
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:34 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SC
+-- Compiling architecture rtl of gen_SC
+End time: 17:44:34 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:34 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_i2c
+-- Compiling architecture rtl of ctrl_i2c
+End time: 17:44:35 on Jun 13,2019, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0
+
+} {} {}} ../hdl/Displays/Displays.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Displays/Displays.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity displays
+-- Compiling architecture rtl of displays
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:37 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MEDTSCAP_sim
+-- Compiling architecture estructural of MEDTSCAP_sim
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading entity timer
+-- Loading entity periferico_i2c
+-- Loading entity procesador_medida_T
+-- Loading entity displays
+-- Loading entity pll_100MHz
+End time: 17:44:37 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package altera_mf_components
+-- Compiling entity RAM_dp_256x8
+-- Compiling architecture SYN of ram_dp_256x8
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_i2c
+-- Compiling architecture estructural of interfaz_i2c
+-- Loading entity gen_SCL
+-- Loading entity ctrl_i2c
+-- Loading entity reg_out_SDA
+-- Loading entity filtro_SDA
+-- Loading entity reg_in_SDA
+
+} {} {}} {../hdl/Periferico SPI/gen_SC.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SC
+-- Compiling architecture rtl of gen_SC
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:35 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SCL
+-- Compiling architecture rtl of gen_SCL
+End time: 17:44:35 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Compiling package pack_agente_slave_i2c
+-- Compiling package body pack_agente_slave_i2c
+-- Loading package pack_agente_slave_i2c
+
+} {} {}} ../Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_prueba_pulsador
+-- Compiling architecture test of TB_prueba_pulsador
+-- Loading entity prueba_pulsador
+
+} {} {}} ../hdl/periferico_i2c/fifo_256x8_dp.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity fifo_256x8_dp
+-- Compiling architecture rtl of fifo_256x8_dp
+-- Loading package altera_mf_components
+-- Loading entity RAM_dp_256x8
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:34 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SIO
+-- Compiling architecture rtl of reg_in_SIO
+End time: 17:44:34 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity filtro_SDA
+-- Compiling architecture rtl of filtro_SDA
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:35 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity filtro_SDA
+-- Compiling architecture rtl of filtro_SDA
+End time: 17:44:35 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} ../Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity test_prototipo_medida_T
+-- Compiling architecture test of test_prototipo_medida_T
+-- Loading entity MEDTSCAP_sim
+-- Loading entity driver_clk_nRst
+-- Loading entity agente_slave_i2c
+-- Loading entity monitor_bus_i2c
+
+} {} {}} ../Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity monitor_bus_i2c
+-- Compiling architecture sim of monitor_bus_i2c
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:37 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity procesador_medida_T
+-- Compiling architecture rtl of procesador_medida_T
+End time: 17:44:37 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity responder_slave_i2c
+-- Compiling architecture sim of responder_slave_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Compiling entity sequencer_slave_i2c
+-- Compiling architecture sim of sequencer_slave_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/tb_prueba_pulsador.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/tb_prueba_pulsador.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_prueba_pulsador
+-- Compiling architecture test of TB_prueba_pulsador
+-- Loading entity prueba_pulsador
+
+} {} {}} ../hdl/periferico_i2c/interfaz_periferico.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_periferico
+-- Compiling architecture rtl of interfaz_periferico
+-- Loading entity FIFO_dp_256x8
+-- Loading entity fifo_256x8_dp
+
+} {} {}} {../hdl/Periferico SPI/control_SPI.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_SPI
+-- Compiling architecture rtl of ctrl_spi
+
+} {} {}} ../Modelsim/TEST/test_i2c/agente_slave_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity agente_slave_i2c
+-- Compiling architecture sim_struct of agente_slave_i2c
+-- Loading entity responder_slave_i2c
+-- Loading entity colector_slave_i2c
+-- Loading entity monitor_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Loading entity sequencer_slave_i2c
+
+} {} {}} ../hdl/TIMER/timer.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TIMER/timer.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity timer
+-- Compiling architecture rtl of timer
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling package pack_seq_slave_i2c
+-- Compiling package body pack_seq_slave_i2c
+-- Loading package pack_seq_slave_i2c
+
+} {} {}} {../hdl/Periferico SPI/reg_out_SIO.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SIO
+-- Compiling architecture rtl of reg_out_SIO
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_timer
+-- Compiling architecture test of TB_timer
+-- Loading entity timer
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/PLL/pll_100MHz.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/PLL/pll_100MHz.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity pll_100MHz
+-- Compiling architecture sim of pll_100mhz
+-- Compiling architecture SYN of pll_100mhz
+-- Loading entity pll_100MHz
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_periferico
+-- Compiling architecture rtl of interfaz_periferico
+-- Loading entity FIFO_dp_256x8
+-- Loading entity fifo_256x8_dp
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity colector_slave_i2c
+-- Compiling architecture sim of colector_slave_i2c
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:35 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FIFO_dp_256x8
+-- Compiling architecture SYN of fifo_dp_256x8
+End time: 17:44:35 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_agente_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/pack_agente_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Compiling package pack_agente_slave_i2c
+-- Compiling package body pack_agente_slave_i2c
+-- Loading package pack_agente_slave_i2c
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity agente_slave_i2c
+-- Compiling architecture sim_struct of agente_slave_i2c
+-- Loading entity responder_slave_i2c
+-- Loading entity colector_slave_i2c
+-- Loading entity monitor_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Loading entity sequencer_slave_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity driver_clk_nRst
+-- Compiling architecture sim of driver_clk_nRst
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/colector_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/colector_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/colector_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity colector_slave_i2c
+-- Compiling architecture sim of colector_slave_i2c
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SDA
+-- Compiling architecture rtl of reg_out_SDA
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/prueba_pulsador.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/prueba_pulsador.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity prueba_pulsador
+-- Compiling architecture rtl of prueba_pulsador
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:34 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_out_SDA
+-- Compiling architecture rtl of reg_out_SDA
+End time: 17:44:34 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {../hdl/Periferico SPI/periferico_SPI.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_SPI
+-- Compiling architecture estructural of periferico_SPI
+-- Loading entity ctrl_SPI
+-- Loading entity gen_SC
+-- Loading entity reg_in_SIO
+-- Loading entity reg_out_SIO
+
+} {} {}} ../hdl/periferico_i2c/reg_in_SDA.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SDA
+-- Compiling architecture rtl of reg_in_SDA
+
+} {} {}} ../hdl/periferico_i2c/gen_SCL.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity gen_SCL
+-- Compiling architecture rtl of gen_SCL
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SIO
+-- Compiling architecture rtl of reg_in_SIO
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Displays/Displays.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Displays/Displays.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:33 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Displays/Displays.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity displays
+-- Compiling architecture rtl of displays
+End time: 17:44:33 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TIMER/timer.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TIMER/timer.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity timer
+-- Compiling architecture rtl of timer
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/test_prototipo_medida_T.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/test_prototipo_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:37 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/test_prototipo_medida_T.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity test_prototipo_medida_T
+-- Compiling architecture test of test_prototipo_medida_T
+-- Loading entity MEDTSCAP_sim
+-- Loading entity driver_clk_nRst
+-- Loading entity agente_slave_i2c
+-- Loading entity monitor_bus_i2c
+End time: 17:44:37 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MEDTSCAP_sim
+-- Compiling architecture estructural of MEDTSCAP_sim
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading entity timer
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(49): (vcom-1035) Formal port "cnt_mod_25" has OPEN or no actual associated with it.
+
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(49): (vcom-1035) Formal port "inc_periodo" has OPEN or no actual associated with it.
+
+-- Loading entity periferico_i2c
+-- Loading entity procesador_medida_T
+-- Loading entity displays
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(88): (vcom-1035) Formal port "tic_5_a_25s" has OPEN or no actual associated with it.
+
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(88): (vcom-1035) Formal port "cnt_mod_25" has OPEN or no actual associated with it.
+
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(88): (vcom-1035) Formal port "tic_200ms" has OPEN or no actual associated with it.
+
+-- Loading entity pll_100MHz
+** Error (suppressible): C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(74): (vcom-1272) Length of formal "temp_BCD" is 16; length of actual is 12.
+
+** Error (suppressible): C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(83): (vcom-1272) Length of formal "temp_BCD" is 16; length of actual is 12.
+
+** Error (suppressible): C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(88): (vcom-1272) Length of formal "mux_disp" is 8; length of actual is 5.
+
+** Error (suppressible): C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(87): (vcom-1272) Length of formal "seg" is 8; length of actual is 7.
+
+** Error: C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd(107): VHDL Compiler exiting
+
+} {11.0 12.0 13.0 14.0 18.0 19.0 20.0 21.0 22.0 23.0 33.0 34.0} {}} ../hdl/periferico_i2c/control_i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_i2c
+-- Compiling architecture rtl of ctrl_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity procesador_medida_T
+-- Compiling architecture rtl of procesador_medida_T
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity reg_in_SDA
+-- Compiling architecture rtl of reg_in_SDA
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:33 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_SPI
+-- Compiling architecture rtl of ctrl_spi
+End time: 17:44:33 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/agente_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/agente_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/agente_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity agente_slave_i2c
+-- Compiling architecture sim_struct of agente_slave_i2c
+-- Loading entity responder_slave_i2c
+-- Loading entity colector_slave_i2c
+-- Loading entity monitor_slave_i2c
+-- Loading package pack_seq_slave_i2c
+-- Loading entity sequencer_slave_i2c
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity periferico_i2c
+-- Compiling architecture estructural of periferico_i2c
+-- Loading entity interfaz_periferico
+-- Loading entity interfaz_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity test_prototipo_medida_T
+-- Compiling architecture test of test_prototipo_medida_T
+-- Loading entity MEDTSCAP_sim
+-- Loading entity driver_clk_nRst
+-- Loading entity agente_slave_i2c
+-- Loading entity monitor_bus_i2c
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity monitor_bus_i2c
+-- Compiling architecture sim of monitor_bus_i2c
+
+} {} {}} ../hdl/pulsador/prueba_pulsador.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/pulsador/prueba_pulsador.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity prueba_pulsador
+-- Compiling architecture rtl of prueba_pulsador
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_bus_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_bus_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:38 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/monitor_bus_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity monitor_bus_i2c
+-- Compiling architecture sim of monitor_bus_i2c
+End time: 17:44:38 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity test_interfaz_spi
+-- Compiling architecture test of test_interfaz_spi
+-- Loading entity periferico_SPI
+
+} {} {}} ../Modelsim/TEST/test_display/TB_Displays.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity TB_Displays
+-- Compiling architecture test of TB_Displays
+-- Loading entity displays
+
+} {} {}} ../hdl/periferico_i2c/filtro_SDA.vhd {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity filtro_SDA
+-- Compiling architecture rtl of filtro_SDA
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/PLL/pll_100MHz.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/PLL/pll_100MHz.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:36 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/PLL/pll_100MHz.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity pll_100MHz
+-- Compiling architecture sim of pll_100mhz
+-- Compiling architecture SYN of pll_100mhz
+-- Loading entity pll_100MHz
+End time: 17:44:36 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity interfaz_periferico
+-- Compiling architecture rtl of interfaz_periferico
+-- Loading entity FIFO_dp_256x8
+-- Loading entity fifo_256x8_dp
+
+} {} {}} {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity ctrl_SPI
+-- Compiling architecture rtl of ctrl_spi
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/responder_slave_i2c.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/responder_slave_i2c.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:39 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim/test_i2c/responder_slave_i2c.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Loading package MATH_REAL
+-- Loading package pack_random_functions
+-- Loading package pack_agente_slave_i2c
+-- Compiling entity responder_slave_i2c
+-- Compiling architecture sim of responder_slave_i2c
+End time: 17:44:39 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}} {{C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd}} {1 {vcom -work work -2002 -explicit {C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd}
+Model Technology ModelSim ALTERA vcom 10.4d Compiler 2015.12 Dec 30 2015
+Start time: 17:44:35 on Jun 13,2019
+vcom -reportprogress 300 -work work -2002 -explicit C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity fifo_256x8_dp
+-- Compiling architecture rtl of fifo_256x8_dp
+-- Loading package altera_mf_components
+-- Loading entity RAM_dp_256x8
+End time: 17:44:35 on Jun 13,2019, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+} {} {}}

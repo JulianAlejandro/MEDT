@@ -1,0 +1,1807 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/julian/Desktop/HITO_2_ce/Modelsim
+Eagente_slave_i2c
+Z0 w1557570056
+Z1 DPx4 ieee 9 math_real 0 22 Sk6CSihbPL<f[^Shm]=KX0
+Z2 DPx4 work 21 pack_random_functions 0 22 F>9H=kQ^j[57XcUT2JENK1
+Z3 DPx4 work 21 pack_agente_slave_i2c 0 22 i1TAaLHQ3^G?R7PGmWMAB2
+Z4 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z5 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z6 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z7 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z8 dC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim
+Z9 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd
+Z10 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd
+l0
+L11
+V6BU?mOH>N@@imdL8QCE>@3
+!s100 gE8GKAfJUY3KTCI@kYmdU0
+Z11 OV;C;10.4d;61
+32
+Z12 !s110 1562233430
+!i10b 1
+Z13 !s108 1562233430.000000
+Z14 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd|
+Z15 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/agente_slave_i2c.vhd|
+!i113 1
+Z16 o-work work -2002 -explicit
+Z17 tExplicit 1
+Asim_struct
+Z18 DPx4 work 18 pack_seq_slave_i2c 0 22 kkbC=@9<NM_e`Zcc:X5@D2
+Z19 DEx4 work 19 sequencer_slave_i2c 0 22 3f?3]Xb56;V1IK_W5a8HC3
+Z20 DEx4 work 17 monitor_slave_i2c 0 22 ?]X@Sgo[QicRV^1F83?f83
+Z21 DEx4 work 18 colector_slave_i2c 0 22 1haYeohBAgMGT?IeT[]cY1
+Z22 DEx4 work 19 responder_slave_i2c 0 22 k?liIK5KYNe=BWn1ZBlKC2
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+Z23 DEx4 work 16 agente_slave_i2c 0 22 6BU?mOH>N@@imdL8QCE>@3
+l33
+L23
+V^JQ_S=FN2gU:JgA5FF8]=2
+!s100 zP20i`j7czdSdZaPXLKzC2
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 1
+R16
+R17
+Ecolector_slave_i2c
+Z24 w1554739346
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+Z25 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd
+Z26 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd
+l0
+L35
+V1haYeohBAgMGT?IeT[]cY1
+!s100 5RX2icEjCZEF2zOim1^je2
+R11
+32
+R12
+!i10b 1
+R13
+Z27 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd|
+Z28 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/colector_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Asim
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R21
+l53
+L46
+V9gm8ZYL<Tf;224@;@1aVN0
+!s100 `>OAVT4YLBhRg[RjIXH6b2
+R11
+32
+R12
+!i10b 1
+R13
+R27
+R28
+!i113 1
+R16
+R17
+Ectrl_i2c
+Z29 w1559595328
+R4
+R5
+R6
+R7
+R8
+Z30 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd
+Z31 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd
+l0
+L65
+VL2nSSJKflPRdF`k@D4hPa1
+!s100 ea;`HGCH]ObOJIW7GYk?73
+R11
+32
+Z32 !s110 1562233427
+!i10b 1
+Z33 !s108 1562233427.000000
+Z34 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd|
+Z35 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/control_i2c.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z36 DEx4 work 8 ctrl_i2c 0 22 L2nSSJKflPRdF`k@D4hPa1
+l123
+L105
+V4l9iPT>A[0YV6dYUARGgo2
+!s100 =_z7lD1M:bA6>]AlFH`in0
+R11
+32
+R32
+!i10b 1
+R33
+R34
+R35
+!i113 1
+R16
+R17
+Ectrl_spi
+Z37 w1561922636
+R4
+R5
+R6
+R7
+R8
+Z38 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd
+Z39 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd
+l0
+L7
+VzS=hF^R1ilzfl11FX4F[@1
+!s100 ^]5V]UM>VS<IMPCHzz6W>0
+R11
+32
+Z40 !s110 1562233426
+!i10b 1
+Z41 !s108 1562233426.000000
+Z42 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd|
+Z43 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/control_SPI.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z44 DEx4 work 8 ctrl_spi 0 22 zS=hF^R1ilzfl11FX4F[@1
+l51
+L38
+VmS1KmU@^FFi4o2V>cQAne1
+!s100 kTZIJ:VFMK?Q7<4iKg4K61
+R11
+32
+R40
+!i10b 1
+R41
+R42
+R43
+!i113 1
+R16
+R17
+Edisplays
+Z45 w1562233422
+R4
+R5
+R6
+R7
+R8
+Z46 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Displays/Displays.vhd
+Z47 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Displays/Displays.vhd
+l0
+L10
+V6MTP_mCz9O;oHL@P@PSIM0
+!s100 Qlm6d6BZ=SD8l2PbcHd;a1
+R11
+32
+Z48 !s110 1562233425
+!i10b 1
+Z49 !s108 1562233425.000000
+Z50 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Displays/Displays.vhd|
+Z51 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Displays/Displays.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z52 DEx4 work 8 displays 0 22 6MTP_mCz9O;oHL@P@PSIM0
+l58
+L28
+V7LkoKghV;Ckm]eUK<k3h_3
+!s100 eNN4ik_02S;X6><mcE2T>3
+R11
+32
+R48
+!i10b 1
+R49
+R50
+R51
+!i113 1
+R16
+R17
+Edriver_clk_nrst
+R24
+R6
+R7
+R8
+Z53 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd
+Z54 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd
+l0
+L8
+VdgKHegBA7OTlFnYf?fdE;2
+!s100 @j]Jzm[oR>=iRjbZ==cjb3
+R11
+32
+Z55 !s110 1562233431
+!i10b 1
+Z56 !s108 1562233431.000000
+Z57 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd|
+Z58 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/driver_clk_nRst.vhd|
+!i113 1
+R16
+R17
+Asim
+R6
+R7
+Z59 DEx4 work 15 driver_clk_nrst 0 22 dgKHegBA7OTlFnYf?fdE;2
+l17
+L16
+V9m]NIzjm7mj3gSk__fk1G2
+!s100 MWSl@CKm4>3WQg6z50bCB2
+R11
+32
+R55
+!i10b 1
+R56
+R57
+R58
+!i113 1
+R16
+R17
+Efifo_256x8_dp
+Z60 w1559595804
+R4
+R5
+R6
+R7
+R8
+Z61 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd
+Z62 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd
+l0
+L11
+VX5aeNLj_bWj59UbNTT@Y?0
+!s100 H]lFPll<7ie3[@FQX1?=72
+R11
+32
+R32
+!i10b 1
+R33
+Z63 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd|
+Z64 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/fifo_256x8_dp.vhd|
+!i113 1
+R16
+R17
+Artl
+Z65 DPx9 altera_mf 20 altera_mf_components 0 22 JIZVPUohD7dNa?8:C5^LG2
+Z66 DEx4 work 12 ram_dp_256x8 0 22 S]jOh2I`XMiDW3HjF`<XJ3
+R4
+R5
+R6
+R7
+Z67 DEx4 work 13 fifo_256x8_dp 0 22 X5aeNLj_bWj59UbNTT@Y?0
+l36
+L26
+Vzz5SfR?Y=3BCco`3HUgV62
+!s100 8ej];]EkMPPA4I?Y5f=`60
+R11
+32
+R32
+!i10b 1
+R33
+R63
+R64
+!i113 1
+R16
+R17
+Efifo_dp_256x8
+Z68 w1553014242
+R6
+R7
+R8
+Z69 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd
+Z70 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd
+l0
+L43
+Vz:f8QI[PK5z6z:So`XdS50
+!s100 45WYU0kLGh`XO^Kh>2NL[0
+R11
+32
+R32
+!i10b 1
+R33
+Z71 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd|
+Z72 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/FIFO_dp_256x8.vhd|
+!i113 1
+R16
+R17
+Asyn
+R6
+R7
+Z73 DEx4 work 13 fifo_dp_256x8 0 22 z:f8QI[PK5z6z:So`XdS50
+l96
+L60
+VKSEIEmX:WkGPndBSM8Q:U3
+!s100 FE39O_[@JSLH^zVPcQ@;;0
+R11
+32
+R32
+!i10b 1
+R33
+R71
+R72
+!i113 1
+R16
+R17
+Efiltro_sda
+Z74 w1553017796
+R4
+R5
+R6
+R7
+R8
+Z75 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd
+Z76 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd
+l0
+L34
+Vj:?PmGN:kh2O4hbYmR=P[3
+!s100 Az8cVgn;:^_]P_[V0j7h32
+R11
+32
+R32
+!i10b 1
+R33
+Z77 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd|
+Z78 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/filtro_SDA.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z79 DEx4 work 10 filtro_sda 0 22 j:?PmGN:kh2O4hbYmR=P[3
+l48
+L42
+Vm5?M6o3K1a9R@XfcN6Y2Z1
+!s100 lK0aLMC__AbBRoc<=XJkF1
+R11
+32
+R32
+!i10b 1
+R33
+R77
+R78
+!i113 1
+R16
+R17
+Egen_sc
+Z80 w1555092482
+R4
+R5
+R6
+R7
+R8
+Z81 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd
+Z82 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd
+l0
+L10
+V`^]abalDUjTeTZeNl4U[;0
+!s100 SAKl<6:6]J4A1KQH;:@Em3
+R11
+32
+R40
+!i10b 1
+R41
+Z83 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd|
+Z84 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/gen_SC.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z85 DEx4 work 6 gen_sc 0 22 `^]abalDUjTeTZeNl4U[;0
+l45
+L22
+V=C:loAklhRe?lVRSKJZlc0
+!s100 `gFI_^E]HK>@IlNfUV`]^3
+R11
+32
+R40
+!i10b 1
+R41
+R83
+R84
+!i113 1
+R16
+R17
+Egen_scl
+Z86 w1554890020
+R4
+R5
+R6
+R7
+R8
+Z87 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd
+Z88 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd
+l0
+L74
+V;iZ<IhQgDWOSz@7Ja[On:2
+!s100 T=FaJY<LNa?0[L5E`A3AK0
+R11
+32
+Z89 !s110 1562233428
+!i10b 1
+Z90 !s108 1562233428.000000
+Z91 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd|
+Z92 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/gen_SCL.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z93 DEx4 work 7 gen_scl 0 22 ;iZ<IhQgDWOSz@7Ja[On:2
+l116
+L87
+Vk?^RYhOIi7PR=IGK19mY@0
+!s100 BSS2JkKJ9WagMYohzTgaU3
+R11
+32
+R89
+!i10b 1
+R90
+R91
+R92
+!i113 1
+R16
+R17
+Einterfaz_i2c
+Z94 w1557500304
+R4
+R5
+R6
+R7
+R8
+Z95 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd
+Z96 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd
+l0
+L43
+VhRi94n07;n^37BziEm2`W0
+!s100 ;m]Lk?V:4K]z7Db4aEc1`2
+R11
+32
+R89
+!i10b 1
+R90
+Z97 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd|
+Z98 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_i2c.vhd|
+!i113 1
+R16
+R17
+Aestructural
+Z99 DEx4 work 10 reg_in_sda 0 22 7F5Iamb<a`QJczGCGdHUj0
+R79
+Z100 DEx4 work 11 reg_out_sda 0 22 T5U`2@TX0No0V35Ao^3Y<0
+R36
+R93
+R4
+R5
+R6
+R7
+Z101 DEx4 work 12 interfaz_i2c 0 22 hRi94n07;n^37BziEm2`W0
+l76
+L59
+VaX2BVEe<b^C`G1YZ?M9fV2
+!s100 0k^J:i?FljDl]Rd=3HlZK2
+R11
+32
+R89
+!i10b 1
+R90
+R97
+R98
+!i113 1
+R16
+R17
+Einterfaz_periferico
+Z102 w1557498072
+R4
+R5
+R6
+R7
+R8
+Z103 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd
+Z104 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd
+l0
+L51
+V=V2RiBzzG=Q;2JeTc;J@n0
+!s100 FGJhHL[Mg:dRbI>93X9;R3
+R11
+32
+R89
+!i10b 1
+R90
+Z105 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd|
+Z106 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/interfaz_periferico.vhd|
+!i113 1
+R16
+R17
+Artl
+R67
+R73
+R4
+R5
+R6
+R7
+Z107 DEx4 work 19 interfaz_periferico 0 22 =V2RiBzzG=Q;2JeTc;J@n0
+l103
+L72
+Vb]6>O@4nY;3R=OGBz^iLS1
+!s100 F_3a[;`M^m=nDYhDiO?=m3
+R11
+32
+R89
+!i10b 1
+R90
+R105
+R106
+!i113 1
+R16
+R17
+Emedtscap
+Z108 w1560728868
+R6
+R7
+Z109 dC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/Modelsim
+Z110 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd
+Z111 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd
+l0
+L4
+V_ScH1Ja1AfU30ND=l3^O:3
+!s100 8?m^N<`6e4Cgb49nXC=X;2
+R11
+32
+Z112 !s110 1560735422
+!i10b 1
+Z113 !s108 1560735421.000000
+Z114 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd|
+Z115 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd|
+!i113 1
+R16
+R17
+Aestructural
+Z116 DEx4 work 10 pll_100mhz 0 22 M3IhSU?2f0<`YkWAoiBel0
+DEx4 work 8 displays 0 22 >2E1bMeR:LK6DXNf0CVEH2
+Z117 DEx4 work 19 procesador_medida_t 0 22 Chm4^9Zd:9IBec?;z:jij0
+Z118 DEx4 work 14 periferico_i2c 0 22 Y]lJV@fYMoHRGFW>26=l:1
+DEx4 work 14 periferico_spi 0 22 N>gjoY?^z0LNjjg@VSG<=0
+R4
+R5
+DEx4 work 5 timer 0 22 0VAG0ge6e]AE6z]2Cmc911
+R6
+R7
+DEx4 work 8 medtscap 0 22 _ScH1Ja1AfU30ND=l3^O:3
+l53
+L20
+Vk?IM:^NeN<mhJCOBcYhE93
+!s100 P>gg>@1:ci1GHFA[=g?@e2
+R11
+32
+R112
+!i10b 1
+R113
+R114
+R115
+!i113 1
+R16
+R17
+Emedtscap_sim
+Z119 w1556554936
+R6
+R7
+R8
+8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd
+FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd
+l0
+L4
+VU^O_caaD2k^of_;lgOTzR1
+!s100 bS?jW5d:nVm>Q`JV1^fKC0
+R11
+32
+!s110 1562189780
+!i10b 1
+!s108 1562189780.000000
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd|
+!s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd|
+!i113 1
+R16
+R17
+Aestructural
+R116
+DEx4 work 8 displays 0 22 KY@77JEV7Y`JYAMdBE8>H2
+DEx4 work 19 procesador_medida_t 0 22 <OQ<1=B1d:Yi1nTIlLBKn2
+R118
+R4
+R5
+DEx4 work 5 timer 0 22 J`RmkG:P2N>F?6LjZV=[c0
+R6
+R7
+Z120 DEx4 work 12 medtscap_sim 0 22 U^O_caaD2k^of_;lgOTzR1
+l42
+L19
+Vi_Eg293ERjUU3f@cLgk]02
+!s100 Klf58WM;Rg?C_RW_15kX>1
+R11
+32
+!s110 1560440940
+!i10b 1
+!s108 1560440940.000000
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd|
+!s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd|
+!i113 1
+R16
+R17
+R109
+FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd
+8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/Proyecto_convocatoria_extraordinaria/convocatoria_extraordinaria/HITO_3_ce/hdl/TOP/MEDTXTRA_sim.vhd
+Emedtxstra
+w1560773445
+R6
+R7
+R109
+R110
+R111
+l0
+L4
+V5An9>S]fGT91YJ^_oeRTT1
+!s100 Szh0TXj?QW40QMeO8?;i71
+R11
+32
+!s110 1560773481
+!i10b 1
+!s108 1560773481.000000
+R114
+R115
+!i113 1
+R16
+R17
+Emedtxtra
+Z121 w1561919937
+R6
+R7
+R8
+Z122 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd
+Z123 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd
+l0
+L4
+VhjCH<HR2?0gj]K=N7RQHj1
+!s100 >fiXQ`heTMUz<1=SFe[C_3
+R11
+32
+Z124 !s110 1562233429
+!i10b 1
+Z125 !s108 1562233429.000000
+Z126 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd|
+Z127 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TOP/MEDTXTRA.vhd|
+!i113 1
+R16
+R17
+Aestructural
+R116
+R52
+R117
+R118
+Z128 DEx4 work 14 periferico_spi 0 22 4<G=ioN;Z9QTiDH1Q8h3d3
+R4
+R5
+Z129 DEx4 work 5 timer 0 22 S@_gX<PC<dRQgj8bB9V^O0
+R6
+R7
+DEx4 work 8 medtxtra 0 22 hjCH<HR2?0gj]K=N7RQHj1
+l53
+L20
+ViIW8IO?YbOYP8<j@h]G3j0
+!s100 DAn6I@O1L8HJ@a@1Vo_aK0
+R11
+32
+R124
+!i10b 1
+R125
+R126
+R127
+!i113 1
+R16
+R17
+Emonitor_bus_i2c
+R24
+R4
+R5
+R6
+R7
+R8
+Z130 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd
+Z131 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd
+l0
+L9
+Vk`ibg2A[YmP@ijbo<>?`P2
+!s100 E=H0E93:S2bXk`5D^nHEK1
+R11
+32
+R55
+!i10b 1
+R56
+Z132 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd|
+Z133 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_bus_i2c.vhd|
+!i113 1
+R16
+R17
+Asim
+R4
+R5
+R6
+R7
+Z134 DEx4 work 15 monitor_bus_i2c 0 22 k`ibg2A[YmP@ijbo<>?`P2
+l41
+L15
+V=FUkTXzCE>Em?b7D5MI@E2
+!s100 _T7TN@YSGi3JLK6Mei?G51
+R11
+32
+R55
+!i10b 1
+R56
+R132
+R133
+!i113 1
+R16
+R17
+Emonitor_slave_i2c
+R24
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+Z135 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd
+Z136 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd
+l0
+L53
+V?]X@Sgo[QicRV^1F83?f83
+!s100 _m<6=EAF6WCUF1Az:j^3B0
+R11
+32
+R55
+!i10b 1
+R56
+Z137 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd|
+Z138 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/monitor_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Asim
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R20
+l69
+L68
+VLPHcEm=eDNN6JN_DYOIVk1
+!s100 ^gj9ki<i598SLlQIc]j]=3
+R11
+32
+R55
+!i10b 1
+R56
+R137
+R138
+!i113 1
+R16
+R17
+Ppack_agente_slave_i2c
+R1
+R4
+R5
+R2
+R6
+R7
+R24
+R8
+Z139 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd
+Z140 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd
+l0
+L10
+Vi1TAaLHQ3^G?R7PGmWMAB2
+!s100 :m2do0__Nnf8nQ^ULW_EA2
+R11
+32
+b1
+R55
+!i10b 1
+R56
+Z141 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd|
+Z142 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_agente_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Bbody
+R3
+R1
+R4
+R5
+R2
+R6
+R7
+l0
+L79
+V]FkM9z8f3Q:nHM8J_N>:Z3
+!s100 JKj0_W_nCVFIl]zMInSD60
+R11
+32
+R55
+!i10b 1
+R56
+R141
+R142
+!i113 1
+R16
+R17
+Ppack_random_functions
+R1
+R4
+R5
+R6
+R7
+R24
+R8
+Z143 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd
+Z144 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd
+l0
+L10
+VF>9H=kQ^j[57XcUT2JENK1
+!s100 @_@AXAD4n1mU<O@jW@3>h2
+R11
+32
+b1
+Z145 !s110 1562233432
+!i10b 1
+R56
+Z146 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd|
+Z147 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_random_functions.vhd|
+!i113 1
+R16
+R17
+Bbody
+R2
+R1
+R4
+R5
+R6
+R7
+l0
+L44
+V4IO`<m=9=AMC>7ZLFkdTY2
+!s100 Un?LVZ:gkQ3J77ozm^NoA3
+R11
+32
+R145
+!i10b 1
+R56
+R146
+R147
+!i113 1
+R16
+R17
+Ppack_seq_slave_i2c
+R3
+R1
+R4
+R5
+R2
+R6
+R7
+R24
+R8
+Z148 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd
+Z149 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd
+l0
+L11
+VkkbC=@9<NM_e`Zcc:X5@D2
+!s100 n[eGD>jbk=[mZS<DO<;@A2
+R11
+32
+b1
+R145
+!i10b 1
+Z150 !s108 1562233432.000000
+Z151 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd|
+Z152 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/pack_seq_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Bbody
+R18
+R3
+R1
+R4
+R5
+R2
+R6
+R7
+l0
+L63
+Vo=bVOMQ<^?8WnRhVkml7I3
+!s100 0PlazlQkU:T>^]KKegnTz3
+R11
+32
+R145
+!i10b 1
+R150
+R151
+R152
+!i113 1
+R16
+R17
+Eperiferico_i2c
+Z153 w1557500444
+R4
+R5
+R6
+R7
+R8
+Z154 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd
+Z155 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd
+l0
+L51
+VY]lJV@fYMoHRGFW>26=l:1
+!s100 e>zlD3=i`lWgPEJ>a;16d3
+R11
+32
+R89
+!i10b 1
+R90
+Z156 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd|
+Z157 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/periferico_i2c.vhd|
+!i113 1
+R16
+R17
+Aestructural
+R101
+R107
+R4
+R5
+R6
+R7
+R118
+l74
+L64
+Vk2OAW8?^:^RRFQ>Fif66<0
+!s100 jWbO1N2H`CMaHDhiN;L4c3
+R11
+32
+R89
+!i10b 1
+R90
+R156
+R157
+!i113 1
+R16
+R17
+Eperiferico_spi
+Z158 w1561735266
+R4
+R5
+R6
+R7
+R8
+Z159 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd
+Z160 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd
+l0
+L6
+V4<G=ioN;Z9QTiDH1Q8h3d3
+!s100 eWTDAbUg^D8@dja]YzX[?2
+R11
+32
+R40
+!i10b 1
+R41
+Z161 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd|
+Z162 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/periferico_SPI.vhd|
+!i113 1
+R16
+R17
+Aestructural
+Z163 DEx4 work 11 reg_out_sio 0 22 R>d]QjMhK[THbi@<IbDbR2
+Z164 DEx4 work 10 reg_in_sio 0 22 f8zeUS@]3BIXMkaeXzdHM0
+R85
+R44
+R4
+R5
+R6
+R7
+R128
+l34
+L19
+VJI1ch9QT5jzcoH2D?5Cb73
+!s100 Q;1XfTGZoT@N[O4[_EcG]2
+R11
+32
+R40
+!i10b 1
+R41
+R161
+R162
+!i113 1
+R16
+R17
+Epll_100mhz
+Z165 w1553619402
+R6
+R7
+R8
+Z166 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/PLL/pll_100MHz.vhd
+Z167 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/PLL/pll_100MHz.vhd
+l0
+L43
+VM3IhSU?2f0<`YkWAoiBel0
+!s100 X]FOlS`[@X1?7NhU158C]2
+R11
+32
+R124
+!i10b 1
+R125
+Z168 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/PLL/pll_100MHz.vhd|
+Z169 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/PLL/pll_100MHz.vhd|
+!i113 1
+R16
+R17
+Asyn
+R6
+R7
+R116
+l138
+L64
+VLg9hS28i[?oF8o5A19]Pj2
+!s100 13M9Ii]]OSzz91JZ7_K0B1
+R11
+32
+R124
+!i10b 1
+R125
+R168
+R169
+!i113 1
+R16
+R17
+Asim
+R6
+R7
+R116
+l52
+L51
+V>QV9?UGoW9VM<A]<[^=XX0
+!s100 NjKhk;U4I9<QkR5V9Kbh13
+R11
+32
+R124
+!i10b 1
+R125
+R168
+R169
+!i113 1
+R16
+R17
+Eprocesador_medida_t
+Z170 w1561981748
+R4
+R5
+R6
+R7
+R8
+Z171 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd
+Z172 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd
+l0
+L10
+VChm4^9Zd:9IBec?;z:jij0
+!s100 e@n^FHcJ2k7PM0f^T`R5@1
+R11
+32
+R124
+!i10b 1
+R125
+Z173 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd|
+Z174 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Procesador Medida/procesador_medida_T.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R117
+l93
+L44
+VVnG[Vi=oDe_mMZWj8>Zi20
+!s100 CIfJ3?bkU572MY71RkCKc3
+R11
+32
+R124
+!i10b 1
+R125
+R173
+R174
+!i113 1
+R16
+R17
+Eprueba_pulsador
+Z175 w1560869516
+R4
+R5
+R6
+R7
+R8
+Z176 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/pulsador/prueba_pulsador.vhd
+Z177 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/pulsador/prueba_pulsador.vhd
+l0
+L7
+V0^mYkCgfiMmfMDVXe12AO0
+!s100 EaDClG]kAclRg]Vm31mJA1
+R11
+32
+R124
+!i10b 1
+R125
+Z178 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/pulsador/prueba_pulsador.vhd|
+Z179 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/pulsador/prueba_pulsador.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+Z180 DEx4 work 15 prueba_pulsador 0 22 0^mYkCgfiMmfMDVXe12AO0
+l36
+L19
+VhQTg29@^cN^hX=jN]HAh80
+!s100 [L9AYZlPdHkliC;<MQ7CA0
+R11
+32
+R124
+!i10b 1
+R125
+R178
+R179
+!i113 1
+R16
+R17
+Eram_dp_256x8
+R68
+R65
+R6
+R7
+R8
+Z181 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd
+Z182 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd
+l0
+L43
+VS]jOh2I`XMiDW3HjF`<XJ3
+!s100 RbU^_4IELz84gQCa5NhJ51
+R11
+32
+R89
+!i10b 1
+R90
+Z183 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd|
+Z184 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/RAM_DP_256x8.vhd|
+!i113 1
+R16
+R17
+Asyn
+R65
+R6
+R7
+R66
+l61
+L57
+V[?EnFTn5Pigm8RFGbIA903
+!s100 _jd^4UcGJE>]?TndSbjN00
+R11
+32
+R89
+!i10b 1
+R90
+R183
+R184
+!i113 1
+R16
+R17
+Ereg_in_sda
+Z185 w1551102938
+R4
+R5
+R6
+R7
+R8
+Z186 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd
+Z187 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd
+l0
+L38
+V7F5Iamb<a`QJczGCGdHUj0
+!s100 TDDH;?I`[dkk1fWO5hjIO2
+R11
+32
+R124
+!i10b 1
+R125
+Z188 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd|
+Z189 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_in_SDA.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R99
+l49
+L48
+V^Qa0e=V`HZzH;FKA7SE;43
+!s100 QR;D^NLIckE4=RAMPMWN?3
+R11
+32
+R124
+!i10b 1
+R125
+R188
+R189
+!i113 1
+R16
+R17
+Ereg_in_sio
+Z190 w1555092614
+R4
+R5
+R6
+R7
+R8
+Z191 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd
+Z192 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd
+l0
+L9
+Vf8zeUS@]3BIXMkaeXzdHM0
+!s100 cdK9oUXh8Q=gbmT[CHHWz2
+R11
+32
+R40
+!i10b 1
+R41
+Z193 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd|
+Z194 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_in_SIO.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R164
+l20
+L19
+V4b_6BG5:mU71^zSbRU[9c0
+!s100 eB=SYiM<DzoBZnkm_DAc?0
+R11
+32
+R40
+!i10b 1
+R41
+R193
+R194
+!i113 1
+R16
+R17
+Ereg_out_sda
+Z195 w1551202146
+R4
+R5
+R6
+R7
+R8
+Z196 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd
+Z197 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd
+l0
+L48
+VT5U`2@TX0No0V35Ao^3Y<0
+!s100 IWIKD^0XC6FjMR`ED1^m73
+R11
+32
+R40
+!i10b 1
+R41
+Z198 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd|
+Z199 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/periferico_i2c/reg_out_SDA.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R100
+l64
+L60
+V3UY1PkUlBR?h;1EeA=ign3
+!s100 lVe3N`DilmVo=nU7_H?NZ2
+R11
+32
+R40
+!i10b 1
+R41
+R198
+R199
+!i113 1
+R16
+R17
+Ereg_out_sio
+Z200 w1555092578
+R4
+R5
+R6
+R7
+R8
+Z201 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd
+Z202 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd
+l0
+L9
+VR>d]QjMhK[THbi@<IbDbR2
+!s100 oc21dJk:5THkFedNLJW762
+R11
+32
+R48
+!i10b 1
+R49
+Z203 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd|
+Z204 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/Periferico SPI/reg_out_SIO.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R163
+l24
+L20
+V5L3][Va1Qa39DkBAGFz0o1
+!s100 X`8Ee9I]OBOmP:8m]R@e41
+R11
+32
+R48
+!i10b 1
+R49
+R203
+R204
+!i113 1
+R16
+R17
+Eresponder_slave_i2c
+R24
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+Z205 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd
+Z206 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd
+l0
+L40
+Vk?liIK5KYNe=BWn1ZBlKC2
+!s100 RmkmgYX73MKKPKQh8_bNQ1
+R11
+32
+R145
+!i10b 1
+R150
+Z207 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd|
+Z208 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/responder_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Asim
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R22
+l59
+L51
+VElP`ZFj::5nzG4XehKX_M2
+!s100 Y`B^G;M_gziF[Qzjn9FOC1
+R11
+32
+R145
+!i10b 1
+R150
+R207
+R208
+!i113 1
+R16
+R17
+Esequencer_slave_i2c
+Z209 w1556364052
+R18
+R3
+R1
+R2
+R4
+R5
+R6
+R7
+R8
+Z210 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd
+Z211 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd
+l0
+L32
+V3f?3]Xb56;V1IK_W5a8HC3
+!s100 zVQ4Ynbi=T=@V^h[XmU_T0
+R11
+32
+R145
+!i10b 1
+R150
+Z212 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd|
+Z213 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/sequencer_slave_i2c.vhd|
+!i113 1
+R16
+R17
+Asim
+R18
+R3
+R1
+R2
+R4
+R5
+R6
+R7
+R19
+l47
+L46
+VY?mPbRjccB`R3c@JFG8Rg0
+!s100 Y?aan??cehM6CV_^6ngO^1
+R11
+32
+R145
+!i10b 1
+R150
+R212
+R213
+!i113 1
+R16
+R17
+Etb_displays
+Z214 w1560711598
+R4
+R5
+R6
+R7
+R8
+Z215 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd
+Z216 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd
+l0
+L5
+VnfHV4>fcig3nG_j7QB7XP1
+!s100 0C[7^j[efW4B2R>@D]T4k3
+R11
+32
+R12
+!i10b 1
+R13
+Z217 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd|
+Z218 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_display/TB_Displays.vhd|
+!i113 1
+R16
+R17
+Atest
+R52
+R4
+R5
+R6
+R7
+DEx4 work 11 tb_displays 0 22 nfHV4>fcig3nG_j7QB7XP1
+l28
+L9
+V6MACE1Z;1mKK9B;aobdNC2
+!s100 UNM]HDVn2c=ZfM_:aM7`Y2
+R11
+32
+R12
+!i10b 1
+R13
+R217
+R218
+!i113 1
+R16
+R17
+Etb_prueba_pulsador
+Z219 w1560869128
+R4
+R5
+R6
+R7
+R8
+Z220 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd
+Z221 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd
+l0
+L5
+V7D=A3n>:_:YVT3<b7FmoX0
+!s100 e[IYgZ9bBl;NT;7818L@Y0
+R11
+32
+R12
+!i10b 1
+R13
+Z222 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd|
+Z223 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_pulsador/tb_prueba_pulsador.vhd|
+!i113 1
+R16
+R17
+Atest
+R180
+R4
+R5
+R6
+R7
+DEx4 work 18 tb_prueba_pulsador 0 22 7D=A3n>:_:YVT3<b7FmoX0
+l24
+L9
+VHG_ON7=6FLg3I9i`]Xf1<2
+!s100 9TS3o0egBgY=?X90h?Mi72
+R11
+32
+R12
+!i10b 1
+R13
+R222
+R223
+!i113 1
+R16
+R17
+Etb_timer
+Z224 w1560728942
+R4
+R5
+R6
+R7
+R8
+Z225 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd
+Z226 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd
+l0
+L5
+V;?zoi;8iT`blnU<8U^bgY0
+!s100 B:nCh=XTZ<IVV9;U[dVoI1
+R11
+32
+R12
+!i10b 1
+R13
+Z227 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd|
+Z228 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_timer/TB_timer.vhd|
+!i113 1
+R16
+R17
+Atest
+R129
+R4
+R5
+R6
+R7
+DEx4 work 8 tb_timer 0 22 ;?zoi;8iT`blnU<8U^bgY0
+l24
+L9
+VeBI4zi`_cd>k?4RXZNXTF1
+!s100 O=dI_LFS;;UV^iImU80Ia0
+R11
+32
+R12
+!i10b 1
+R13
+R227
+R228
+!i113 1
+R16
+R17
+Etest_interfaz_spi
+Z229 w1562169371
+R4
+R5
+R6
+R7
+R8
+Z230 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd
+Z231 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd
+l0
+L12
+VoMLP2UC]<k7DH<UN9=GjO3
+!s100 >fDakngbYd`9Ni7>`HA5<1
+R11
+32
+R145
+!i10b 1
+R150
+Z232 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd|
+Z233 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd|
+!i113 1
+R16
+R17
+Atest
+R128
+R4
+R5
+R6
+R7
+Z234 DEx4 work 17 test_interfaz_spi 0 22 oMLP2UC]<k7DH<UN9=GjO3
+l30
+L15
+Z235 VMYMD8R??cFP3BznU4dGm73
+Z236 !s100 jl;LRWL9eU5S@a1;K;k<11
+R11
+32
+R145
+!i10b 1
+R150
+R232
+R233
+!i113 1
+R16
+R17
+Etest_prototipo_medida_t
+Z237 w1557570346
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+Z238 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd
+Z239 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd
+l0
+L12
+VbkCfXSzj`k8SXUbdj[:I00
+!s100 7=G[Q0l995[DFdcSko`6I1
+R11
+32
+R12
+!i10b 1
+R13
+Z240 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd|
+Z241 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/Modelsim/TEST/test_i2c/test_prototipo_medida_T.vhd|
+!i113 1
+R16
+R17
+Atest
+R134
+R23
+R59
+R120
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+DEx4 work 23 test_prototipo_medida_t 0 22 bkCfXSzj`k8SXUbdj[:I00
+l35
+L15
+Vz1OHACY7RTQDUlEo`760g2
+!s100 GN1`:iMXaj^9WSXQT`go@2
+R11
+32
+R12
+!i10b 1
+R13
+R240
+R241
+!i113 1
+R16
+R17
+Etimer
+Z242 w1562170595
+R4
+R5
+R6
+R7
+R8
+Z243 8C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TIMER/timer.vhd
+Z244 FC:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TIMER/timer.vhd
+l0
+L9
+VS@_gX<PC<dRQgj8bB9V^O0
+!s100 kZP3<zfkG]:=eRmF7bo[[2
+R11
+32
+R124
+!i10b 1
+R125
+Z245 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TIMER/timer.vhd|
+Z246 !s107 C:/INGENIERIA TELECOMUNICACIONES/DD2/BT2/convocatoria_extraordinaria/HITO 3 validado/HITO_3_ce/hdl/TIMER/timer.vhd|
+!i113 1
+R16
+R17
+Artl
+R4
+R5
+R6
+R7
+R129
+l44
+L24
+V3O4R6m=RiX=6e0]S;l<gg3
+!s100 I9;aQ]OhFJVb0<n9n6HK82
+R11
+32
+R124
+!i10b 1
+R125
+R245
+R246
+!i113 1
+R16
+R17

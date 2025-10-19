@@ -1,0 +1,219 @@
+# Compile of Displays.vhd was successful.
+# Compile of reg_out_SIO.vhd was successful.
+# Compile of control_SPI.vhd was successful.
+# Compile of gen_SC.vhd was successful.
+# Compile of periferico_SPI.vhd was successful.
+# Compile of reg_in_SIO.vhd was successful.
+# Compile of reg_out_SDA.vhd was successful.
+# Compile of control_i2c.vhd was successful.
+# Compile of fifo_256x8_dp.vhd was successful.
+# Compile of FIFO_dp_256x8.vhd was successful.
+# Compile of filtro_SDA.vhd was successful.
+# Compile of gen_SCL.vhd was successful.
+# Compile of interfaz_i2c.vhd was successful.
+# Compile of interfaz_periferico.vhd was successful.
+# Compile of periferico_i2c.vhd was successful.
+# Compile of RAM_DP_256x8.vhd was successful.
+# Compile of reg_in_SDA.vhd was successful.
+# Compile of pll_100MHz.vhd was successful.
+# Compile of procesador_medida_T.vhd was successful.
+# Compile of timer.vhd was successful.
+# Compile of MEDTXTRA.vhd was successful.
+# Compile of prueba_pulsador.vhd was successful.
+# Compile of tb_prueba_pulsador.vhd was successful.
+# Compile of TB_Displays.vhd was successful.
+# Compile of TB_timer.vhd was successful.
+# Compile of test_prototipo_medida_T.vhd was successful.
+# Compile of agente_slave_i2c.vhd was successful.
+# Compile of colector_slave_i2c.vhd was successful.
+# Compile of driver_clk_nRst.vhd was successful.
+# Compile of monitor_bus_i2c.vhd was successful.
+# Compile of monitor_slave_i2c.vhd was successful.
+# Compile of pack_agente_slave_i2c.vhd was successful.
+# Compile of pack_random_functions.vhd was successful.
+# Compile of pack_seq_slave_i2c.vhd was successful.
+# Compile of responder_slave_i2c.vhd was successful.
+# Compile of sequencer_slave_i2c.vhd was successful.
+# Compile of test_interfaz_spi_entrega.vhd was successful.
+# 37 compiles, 0 failed with no errors.
+# Compile of Displays.vhd was successful.
+# Compile of reg_out_SIO.vhd was successful.
+# Compile of control_SPI.vhd was successful.
+# Compile of gen_SC.vhd was successful.
+# Compile of periferico_SPI.vhd was successful.
+# Compile of reg_in_SIO.vhd was successful.
+# Compile of reg_out_SDA.vhd was successful.
+# Compile of control_i2c.vhd was successful.
+# Compile of fifo_256x8_dp.vhd was successful.
+# Compile of FIFO_dp_256x8.vhd was successful.
+# Compile of filtro_SDA.vhd was successful.
+# Compile of gen_SCL.vhd was successful.
+# Compile of interfaz_i2c.vhd was successful.
+# Compile of interfaz_periferico.vhd was successful.
+# Compile of periferico_i2c.vhd was successful.
+# Compile of RAM_DP_256x8.vhd was successful.
+# Compile of reg_in_SDA.vhd was successful.
+# Compile of pll_100MHz.vhd was successful.
+# Compile of procesador_medida_T.vhd was successful.
+# Compile of timer.vhd was successful.
+# Compile of MEDTXTRA.vhd was successful.
+# Compile of prueba_pulsador.vhd was successful.
+# Compile of tb_prueba_pulsador.vhd was successful.
+# Compile of TB_Displays.vhd was successful.
+# Compile of TB_timer.vhd was successful.
+# Compile of test_prototipo_medida_T.vhd was successful.
+# Compile of agente_slave_i2c.vhd was successful.
+# Compile of colector_slave_i2c.vhd was successful.
+# Compile of driver_clk_nRst.vhd was successful.
+# Compile of monitor_bus_i2c.vhd was successful.
+# Compile of monitor_slave_i2c.vhd was successful.
+# Compile of pack_agente_slave_i2c.vhd was successful.
+# Compile of pack_random_functions.vhd was successful.
+# Compile of pack_seq_slave_i2c.vhd was successful.
+# Compile of responder_slave_i2c.vhd was successful.
+# Compile of sequencer_slave_i2c.vhd was successful.
+# Compile of test_interfaz_spi_entrega.vhd was successful.
+# 37 compiles, 0 failed with no errors.
+vsim work.test_interfaz_spi
+# vsim work.test_interfaz_spi 
+# Start time: 14:09:14 on Jul 01,2019
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.test_interfaz_spi(test)
+# Loading work.periferico_spi(estructural)
+# Loading work.ctrl_spi(rtl)
+# Loading work.gen_sc(rtl)
+# Loading work.reg_in_sio(rtl)
+# Loading work.reg_out_sio(rtl)
+add wave  \
+sim:/test_interfaz_spi/clk \
+sim:/test_interfaz_spi/nRst \
+sim:/test_interfaz_spi/tic \
+sim:/test_interfaz_spi/CS \
+sim:/test_interfaz_spi/CL \
+sim:/test_interfaz_spi/SDAT \
+sim:/test_interfaz_spi/fin_tx_temp \
+sim:/test_interfaz_spi/dato_out \
+sim:/test_interfaz_spi/tic_2_5ms \
+sim:/test_interfaz_spi/temp
+run -all
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Failure: fone
+#    Time: 15391580 ns  Iteration: 0  Process: /test_interfaz_spi/line__94 File: C:/Users/julian.malagon.espin/Desktop/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd
+# Break in Process line__94 at C:/Users/julian.malagon.espin/Desktop/HITO_3_ce/Modelsim/TEST/test_SPI/test_interfaz_spi_entrega.vhd line 121
+quit -sim
+# End time: 14:12:58 on Jul 01,2019, Elapsed time: 0:03:44
+# Errors: 0, Warnings: 11
+# Break key hit
+# Compile of Displays.vhd was successful.
+# Compile of reg_out_SIO.vhd was successful.
+# Compile of control_SPI.vhd was successful.
+# Compile of gen_SC.vhd was successful.
+# Compile of periferico_SPI.vhd was successful.
+# Compile of reg_in_SIO.vhd was successful.
+# Compile of reg_out_SDA.vhd was successful.
+# Compile of control_i2c.vhd was successful.
+# Compile of fifo_256x8_dp.vhd was successful.
+# Compile of FIFO_dp_256x8.vhd was successful.
+# Compile of filtro_SDA.vhd was successful.
+# Compile of gen_SCL.vhd was successful.
+# Compile of interfaz_i2c.vhd was successful.
+# Compile of interfaz_periferico.vhd was successful.
+# Compile of periferico_i2c.vhd was successful.
+# Compile of RAM_DP_256x8.vhd was successful.
+# Compile of reg_in_SDA.vhd was successful.
+# Compile of pll_100MHz.vhd was successful.
+# Compile of procesador_medida_T.vhd was successful.
+# Compile of timer.vhd was successful.
+# Compile of MEDTXTRA.vhd was successful.
+# Compile of prueba_pulsador.vhd was successful.
+# Compile of tb_prueba_pulsador.vhd was successful.
+# Compile of TB_Displays.vhd was successful.
+# Compile of TB_timer.vhd was successful.
+# Compile of test_prototipo_medida_T.vhd was successful.
+# Compile of agente_slave_i2c.vhd was successful.
+# Compile of colector_slave_i2c.vhd was successful.
+# Compile of driver_clk_nRst.vhd was successful.
+# Compile of monitor_bus_i2c.vhd was successful.
+# Compile of monitor_slave_i2c.vhd was successful.
+# Compile of pack_agente_slave_i2c.vhd was successful.
+# Compile of pack_random_functions.vhd was successful.
+# Compile of pack_seq_slave_i2c.vhd was successful.
+# Compile of responder_slave_i2c.vhd was successful.
+# Compile of sequencer_slave_i2c.vhd was successful.
+# Compile of test_interfaz_spi_entrega.vhd was successful.
+# 37 compiles, 0 failed with no errors.
+vsim work.test_interfaz_spi
+# vsim work.test_interfaz_spi 
+# Start time: 14:14:32 on Jul 01,2019
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.test_interfaz_spi(test)
+# Loading work.periferico_spi(estructural)
+# Loading work.ctrl_spi(rtl)
+# Loading work.gen_sc(rtl)
+# Loading work.reg_in_sio(rtl)
+# Loading work.reg_out_sio(rtl)
+add wave  \
+sim:/test_interfaz_spi/clk \
+sim:/test_interfaz_spi/nRst \
+sim:/test_interfaz_spi/tic \
+sim:/test_interfaz_spi/CS \
+sim:/test_interfaz_spi/CL \
+sim:/test_interfaz_spi/SDAT \
+sim:/test_interfaz_spi/fin_tx_temp \
+sim:/test_interfaz_spi/dato_out \
+sim:/test_interfaz_spi/tic_2_5ms \
+sim:/test_interfaz_spi/temp
+run -all
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 1  Instance: /test_interfaz_spi/dut/U1
+# End time: 14:16:56 on Jul 01,2019, Elapsed time: 0:02:24
+# Errors: 0, Warnings: 11

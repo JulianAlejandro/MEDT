@@ -1,0 +1,37 @@
+
+State Machine - |MEDTXTRA|procesador_medida_T:U3|estado_pulso
+Name estado_pulso.espera estado_pulso.p1_on estado_pulso.p0_on estado_pulso.inactivos 
+estado_pulso.inactivos 0 0 0 0 
+estado_pulso.p0_on 0 0 1 1 
+estado_pulso.p1_on 0 1 0 1 
+estado_pulso.espera 1 0 0 1 
+
+State Machine - |MEDTXTRA|procesador_medida_T:U3|estado
+Name estado.rd_FIFO estado.rd_FIFO_numb_bytes estado.espera_fin_tx estado.wr_ini estado.wr_reg_rd estado.wr_reg_dir estado.espera_tic 
+estado.espera_tic 0 0 0 0 0 0 0 
+estado.wr_reg_dir 0 0 0 0 0 1 1 
+estado.wr_reg_rd 0 0 0 0 1 0 1 
+estado.wr_ini 0 0 0 1 0 0 1 
+estado.espera_fin_tx 0 0 1 0 0 0 1 
+estado.rd_FIFO_numb_bytes 0 1 0 0 0 0 1 
+estado.rd_FIFO 1 0 0 0 0 0 1 
+
+State Machine - |MEDTXTRA|periferico_i2c:U2|interfaz_i2c:U1|ctrl_i2c:U1|estado
+Name estado.stop estado.inhabilitar_SCL estado.ACK estado.tx_byte estado.cargar_byte estado.libre 
+estado.libre 0 0 0 0 0 0 
+estado.cargar_byte 0 0 0 0 1 1 
+estado.tx_byte 0 0 0 1 0 1 
+estado.ACK 0 0 1 0 0 1 
+estado.inhabilitar_SCL 0 1 0 0 0 1 
+estado.stop 1 0 0 0 0 1 
+
+State Machine - |MEDTXTRA|periferico_SPI:U1|ctrl_SPI:U0|estado
+Name estado.espera_500ms estado.stop estado.inhabilitar_SC estado.tx_datos estado.espera_1Tclk estado.cargar_byte estado.recibir_datos estado.libre 
+estado.libre 0 0 0 0 0 0 0 0 
+estado.recibir_datos 0 0 0 0 0 0 1 1 
+estado.cargar_byte 0 0 0 0 0 1 0 1 
+estado.espera_1Tclk 0 0 0 0 1 0 0 1 
+estado.tx_datos 0 0 0 1 0 0 0 1 
+estado.inhabilitar_SC 0 0 1 0 0 0 0 1 
+estado.stop 0 1 0 0 0 0 0 1 
+estado.espera_500ms 1 0 0 0 0 0 0 1 
